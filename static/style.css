@@ -2,10 +2,26 @@ body{
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: rgba(0, 139, 139, 0.614);
+    background-color: rgba(0, 139, 139, 0.308);
 }
 h1{
     text-align: center;
     color: white;
     padding: 20px;
+}
+p{
+    text-align: center;
+    color: rgba(255, 255, 255, 0.742)
+
+}
+button{
+    background-color: rgb(55, 1, 105);
+    color: rgb(85, 41, 156);
+    padding: 10px;
+    border: 20px;
+}
+input{
+    background-color: rgb(75, 138, 176);
+    color: rgb(94, 169, 216);
+    border-radius: 50px;
 }
